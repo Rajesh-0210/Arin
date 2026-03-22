@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Arin Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo">Arin Photography</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <button class="theme-toggle"><i class="fas fa-moon"></i></button>
+
+    <!-- Gallery Hero -->
+    <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1400&h=600&fit=crop');">
+        <div class="hero-content">
+            <h1>Complete Photo Gallery</h1>
+            <p>Browse our extensive collection of wedding, birthday, event, and portrait photography.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filters -->
+    <section class="section">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="wedding">Weddings</button>
+                <button class="filter-btn" data-filter="birthday">Birthdays</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+                <button class="filter-btn" data-filter="portraits">Portraits</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Gallery -->
+    <section id="gallery" class="section">
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Weddings -->
+            <div class="gallery-item wedding" data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800" style="background-image: url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&fit=crop');" data-category="wedding"></div>
+            <div class="gallery-item wedding" data-src="https://images.unsplash.com/photo-1544441893-675973e31985?w=800" style="background-image: url('https://images.unsplash.com/photo-1544441893-675973e31985?w=400&fit=crop');" data-category="wedding"></div>
+            
+            <!-- Birthdays -->
+            <div class="gallery-item birthday" data-src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&fit=crop');" data-category="birthday"></div>
+            <div class="gallery-item birthday" data-src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800" style="background-image: url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=400&fit=crop');" data-category="birthday"></div>
+            
+            <!-- Events -->
+            <div class="gallery-item events" data-src="https://images.unsplash.com/photo-1517457373958-b7bdd4587206?w=800" style="background-image: url('https://images.unsplash.com/photo-1517457373958-b7bdd4587206?w=400&fit=crop');" data-category="events"></div>
+            <div class="gallery-item events" data-src="https://images.unsplash.com/photo-1558618047-3c8c76ba6dd5?w=800" style="background-image: url('https://images.unsplash.com/photo-1558618047-3c8c76ba6dd5?w=400&fit=crop');" data-category="events"></div>
+            
+            <!-- Portraits -->
+            <div class="gallery-item portraits" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&fit=crop');" data-category="portraits"></div>
+            <div class="gallery-item portraits" data-src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=800" style="background-image: url('https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&fit=crop');" data-category="portraits"></div>
+            
+            <!-- More images for masonry effect -->
+            <div class="gallery-item wedding" data-src="https://images.unsplash.com/photo-1565819123-4e6565e10dae?w=800" style="background-image: url('https://images.unsplash.com/photo-1565819123-4e6565e10dae?w=400&fit=crop');" data-category="wedding"></div>
+            <div class="gallery-item birthday" data-src="https://images.unsplash.com/photo-1590831370009-cb12f4ab5ecc?w=800" style="background-image: url('https://images.unsplash.com/photo-1590831370009-cb12f4ab5ecc?w=400&fit=crop');" data-category="birthday"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div style="max-width: 1400px; margin: 0 auto; padding: 0 5%;">
+            <h3>Arin Photography</h3>
+            <p>Making memories last forever</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                <a href="#"><i class="fab fa-pinterest"></i> Pinterest</a>
+                <a href="#"><i class="fas fa-envelope"></i> Contact</a>
+            </div>
+            <p>&copy; 2024 Arin Photography. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Full size image">
+        <div style="position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: white;">
+            <button onclick="prevImage()" style="background: rgba(255,255,255,0.2); border: none; color: white; padding: 1rem; border-radius: 50%; margin: 0 1rem; cursor: pointer;"><i class="fas fa-chevron-left"></i></button>
+            <span id="image-counter"></span>
+            <button onclick="nextImage()" style="background: rgba(255,255,255,0.2); border: none; color: white; padding: 1rem; border-radius: 50%; margin: 0 1rem; cursor: pointer;"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Gallery filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.dataset.filter;
+                const items = document.querySelectorAll('.gallery-item');
+                
+                items.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                        item.style.opacity = '1';
+                    } else {
+                        item.style.opacity = '0';
+                        setTimeout(() => { item.style.display = 'none'; }, 300);
+                    }
+                });
+            });
+        });
+
+        let currentImageIndex = 0;
+        const allImages = Array.from(document.querySelectorAll('.gallery-item'));
+
+        function prevImage() {
+            currentImageIndex = (currentImageIndex - 1 + allImages.length) % allImages.length;
+            showImage(allImages[currentImageIndex].dataset.src);
+        }
+
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % allImages.length;
+            showImage(allImages[currentImageIndex].dataset.src);
+        }
+
+        function showImage(src) {
+            document.querySelector('.lightbox img').src = src;
+            document.getElementById('image-counter').textContent = `${currentImageIndex + 1} / ${allImages.length}`;
+        }
+    </script>
+</body>
+</html>
+
